@@ -1,5 +1,8 @@
 Network Upgrader – Upgrade Pipes, Cables, and Chutes
 
+![ANetworkUpgrader](https://github.com/user-attachments/assets/032f1faa-a817-4432-9387-8fca8fb72494)
+
+
 A StationeersLaunchPad mod that adds a console command to upgrade consecutive straight pipes, cables, and chutes to their long variants (3/5/10 segments).
 
 Features
