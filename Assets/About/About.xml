@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetadata xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>NetworkUpgrader [StationeersLaunchPad]</Name>
+  <Author>JXSN</Author>
+  <Version>1.0.0</Version>
+  <!-- Steam description using steam styling tags for Steam workshop page -->
+  <Description>
+	  [h1]NetworkUpgrader[/h1]
+	  
+	  Add via Steam
+
+	  [h3]Latest test: 2025-09-12[/h3]
+
+  </Description>
+  <!-- Ingame Description using TMP tags for Workshop menu -->
+  <InGameDescription>
+	  <![CDATA[<size="30"><color=#ffa500>NetworkUpgrader</color></size>
+<b>WARNING:</b> <color=#ff0000>This is a StationeersLaunchPad Plugin Mod. It requires BepInEx to be installed with the StationeersLaunchPad plugin.</color>
+<br>
+<b>NetworkUpgrader</b>
+Brought to you by JacksonTheMaster
+<br>
+]]>
+  </InGameDescription>
+  <!-- All contents of ChangeLog should be changed for each publication for Steam workshop page -->
+  <ChangeLog>
+    [h3]Version 1.0.0:[/h3]
+    [list]
+    [*]Initial release
+    [/list]
+  </ChangeLog>
+  <!-- StationeersLaunchPad and BepInEx tags for Steam workshop page will be automatically added by the framework when publishing -->
+  <Tags>
+    <Tag>StationeersLaunchPad</Tag>
+  </Tags>
+  <!-- Automatic downloads of dependencies -->
+  <Dependencies />
+  <!-- Automatic reordering of the mods list -->
+  <LoadBefore />
+  <LoadAfter />
+</ModMetadata>
